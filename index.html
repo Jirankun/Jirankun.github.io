@@ -635,7 +635,139 @@
                         </a>
                     </div>
                 </section>
+                <section class="section contact-section" aria-labelledby="contactFormTitle">
+                    <style>
+                        .section.contact-section {
+                            margin: 30px 0;
+                            padding: 28px 0 32px;
+                            border-block: 1px solid var(--md-sys-color-outline-variant, currentColor);
+                            border-radius: 0;
+                            background: transparent;
+                        }
 
+                        .contact-section__inner {
+                            width: min(100%, 760px);
+                        }
+
+                        .contact-section__intro {
+                            margin: 0 0 22px;
+                            color: var(--md-sys-color-on-surface-variant, inherit);
+                            line-height: 1.65;
+                        }
+
+                        .contact-form {
+                            display: grid;
+                            gap: 22px;
+                        }
+
+                        .contact-form__field {
+                            display: grid;
+                            gap: 8px;
+                        }
+
+                        .contact-form__label {
+                            color: var(--md-sys-color-on-surface, inherit);
+                            font-size: 0.9rem;
+                            font-weight: 600;
+                        }
+
+                        .tip-form {
+                            color: rgb(0, 255, 0);
+                        }
+
+                        .contact-form__input,
+                        .contact-form__message {
+                            width: 100%;
+                            padding: 12px 0;
+                            border: 0;
+                            border-bottom: 1px solid var(--md-sys-color-outline-variant, currentColor);
+                            border-radius: 0;
+                            outline: 0;
+                            background: transparent;
+                            color: var(--md-sys-color-on-surface, inherit);
+                            font: inherit;
+                            transition: border-color 160ms ease;
+                        }
+
+                        .contact-form__input:focus,
+                        .contact-form__message:focus {
+                            border-bottom-color: var(--md-sys-color-primary, currentColor);
+                        }
+
+                        .contact-form__input::placeholder,
+                        .contact-form__message::placeholder {
+                            color: var(--md-sys-color-on-surface-variant, currentColor);
+                            opacity: 0.75;
+                        }
+
+                        .contact-form__message {
+                            min-height: 128px;
+                            resize: vertical;
+                        }
+
+                        .contact-form__submit {
+                            justify-self: start;
+                            display: inline-flex;
+                            align-items: center;
+                            gap: 9px;
+                            min-height: 44px;
+                            padding: 0 18px;
+                            border: 0;
+                            border-radius: 4px;
+                            background: var(--m3-inverse-primary, #6750a4);
+                            color: #fff;
+                            font: inherit;
+                            font-weight: 600;
+                            cursor: pointer;
+                            transition: filter 160ms ease, transform 160ms ease;
+                        }
+
+                        .contact-form__submit:hover {
+                            filter: brightness(1.08);
+                        }
+
+                        .contact-form__submit:active {
+                            transform: translateY(1px);
+                        }
+
+                        .contact-form__submit:focus-visible,
+                        .contact-form__input:focus-visible,
+                        .contact-form__message:focus-visible {
+                            outline: 2px solid var(--md-sys-color-primary, currentColor);
+                            outline-offset: 3px;
+                        }
+
+                        @media (prefers-reduced-motion: reduce) {
+                            .contact-form__input,
+                            .contact-form__message,
+                            .contact-form__submit {
+                                transition: none;
+                            }
+                        }
+                    </style>
+                    <div class="contact-section__inner">
+                        <h2 class="section-title" id="contactFormTitle">Kirim Pesan</h2>
+                        <p class="contact-section__intro">Jika ada yang pertanyaan, silahkan tanya dengan mengisi formulir dibawah ini :</p>
+                        <form class="contact-form" action="https://formsubmit.co/hello@zhyllanfyllah.my.id" method="POST">
+                            <label class="contact-form__field">
+                                <span class="contact-form__label">Email*</span>
+                                <input class="contact-form__input" type="email" name="email" autocomplete="email" placeholder="nama@email.com" required />
+                            </label>
+                            <label class="contact-form__field">
+                                <span class="contact-form__label">Pesan*</span>
+                                <textarea class="contact-form__message" name="message" placeholder="Ketik pesan Kamu..." rows="5" required></textarea>
+                            </label>
+                            <input type="hidden" name="_next" value="https://zhyllanfyllah.my.id/thanks/index.html">
+                            <p class="tip-form"> * = Wajib di isi</p>
+                            <button class="contact-form__submit" type="submit">
+                                Kirim pesan
+                            </button>
+
+                        </form>
+
+                    </div>
+
+                </section>
                 <div class="footer">
                     © 2025 Zhyllan Fyllah — Jirankun | dihosting menggunakan
                     <a href="https://cloudflare.com" style="color: var(--md-sys-color-primary)">Cloudflare</a>
@@ -699,10 +831,6 @@
             <a class="fab-item" href="https://zhyllanfyllah.my.id/open" target="_blank" rel="noopener">
                 <span class="material-icons-round">chat</span>
                 <span class="fab-tip">Kontak &amp; Tautan</span>
-            </a>
-            <a class="fab-item" href="https://zhyllanfyllah.my.id/ai" target="_blank" rel="noopener">
-                <span class="ic fab-ai-icon" aria-hidden="true"></span>
-                <span class="fab-tip">Tanya Fylia AI</span>
             </a>
         </nav>
 
