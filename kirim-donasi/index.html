@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Donasi |  Zhyllan Fyllah</title>
+<meta name="description" content="Dukung — Zhyllan Fyllah">
+<meta name="author" content="Zhyllan Fyllah">
+<meta name="theme-color" content="#141218">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Dukung — Zhyllan Fyllah">
+<meta property="og:description" content="Scan QRIS atau traktir kopi lewat Buy Me a Coffee.">
+<meta property="og:image" content="https://cdn.zhyllanfyllah.my.id/cdn/privite/assets/portofolio/og-image.jpg">
+
+<link rel="icon" type="image/png" href="https://cdn.zhyllanfyllah.my.id/cdn/privite/assets/portofolio/favicon.png">
+
+<link rel="preconnect" href="https://cdn.zhyllanfyllah.my.id" crossorigin>
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons+Round">
+<link rel="stylesheet" href="https://cdn.zhyllanfyllah.my.id/cdn/public/css/materialZ/1.0.0.css">
+<link rel="stylesheet" href="https://cdn.zhyllanfyllah.my.id/cdn/privite/css/kirim-donasi/1.0.0.css">
+</head>
+<body>
+
+<div class="support-card">
+
+  <div class="profile-wrap m3-profile" data-m3-profile>
+    <img
+      src="https://github.com/jirankun.png"
+      alt="Foto Zhyllan Fyllah"
+      width="120"
+      height="120"
+      decoding="async">
+  </div>
+
+  <h1 class="support-name">Zhyllan Fyllah</h1>
+  <p class="support-desc">
+    Hey yooo what's up! Makasih banyak udah mampir di proyek dan profile gw.
+    Pilih metode dukungan di bawah ini biar gw makin semangat ngoding dan dapet
+    beli kopi sebungkus 😁 Sukarela aja, gw terima apa adanya...
+  </p>
+
+  <div class="menu-buttons">
+    <button class="btn-option btn-qris" id="qrisBtn" onclick="toggleQris()" type="button" aria-expanded="false">
+      <span class="btn-label-wrap">
+        <span class="btn-label-item qris-label">
+          <span class="material-icons-round">qr_code_2</span>
+          <span>Scan QRIS</span>
+        </span>
+        <span class="btn-label-item close-label">
+          <span class="material-icons-round">close</span>
+          <span>Tutup</span>
+        </span>
+      </span>
+    </button>
+
+    <div class="or">atau</div>
+
+    <a href="https://buymeacoffee.com/jirankun"
+       target="_blank" rel="noopener noreferrer"
+       class="btn-option btn-bmc">
+      <span class="material-icons-round">coffee</span>
+      Buy Me a Coffee
+    </a>
+  </div>
+
+</div>
+
+<div id="qris-popup" class="popup-overlay" role="dialog" aria-modal="true" aria-labelledby="qrisTitle" onclick="closeQrisFromBackdrop(event)">
+  <div class="popup-content">
+    <h2 class="popup-title" id="qrisTitle">Scan QRIS</h2>
+    <p class="popup-desc">
+      Gunain GoPay, OVO, Dana, ShopeePay, atau aplikasi apa aja...
+    </p>
+
+    <div class="qris-wrap" oncontextmenu="return false;">
+      <img src="https://cdn.zhyllanfyllah.my.id/cdn/privite/assets/all/qris.jpeg" alt="QRIS Code" class="qris-img"
+           draggable="false"
+           onerror="this.onerror=null;this.src='https://via.placeholder.com/480x480/ffffff/6c5ce7?text=QRIS';">
+      <div class="qris-shield" aria-hidden="true"></div>
+    </div>
+
+    <div class="btn-close-target" id="closeTarget" aria-hidden="true"></div>
+  </div>
+</div>
+
+<script src="https://cdn.zhyllanfyllah.my.id/cdn/public/js/materialZ/1.0.0.js" defer></script>
+<script src="https://cdn.zhyllanfyllah.my.id/cdn/privite/js/kirim-donasi/1.0.0.js" defer></script>
+
+</body>
+</html>

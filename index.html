@@ -177,39 +177,13 @@
         <div class="page">
             <aside class="sidebar">
                 <div class="sidebar-top">
-                    <div class="profile-photo-wrap">
+                    <div class="profile-photo-wrap m3-profile" data-m3-profile>
                         <img
-                            class="profile-photo"
                             src="https://cdn.zhyllanfyllah.my.id/cdn/privite/assets/portofolio/favicon.png"
                             alt="Foto profil Zhyllan Fyllah"
                             width="140"
                             height="140"
                             decoding="async">
-                        <svg
-                            class="morph-svg"
-                            viewBox="0 0 140 140"
-                            xmlns="http://www.w3.org/2000/svg"
-                            xmlns:xlink="http://www.w3.org/1999/xlink"
-                            aria-hidden="true"
-                            focusable="false"
-                        >
-                            <defs>
-                                <!-- Klip foto memakai path yang sama dengan rangkanya,
-								     jadi morph dari JS otomatis ikut mengubah foto. -->
-                                <clipPath id="photoClip" clipPathUnits="objectBoundingBox">
-                                    <use
-                                        href="#morphFramePath"
-                                        xlink:href="#morphFramePath"
-                                        transform="scale(0.007142857)"
-                                    ></use>
-                                </clipPath>
-                            </defs>
-                            <path
-                                id="morphFramePath"
-                                d="M70 0C108.66 0 140 31.34 140 70s-31.34 70-70 70S0 108.66 0 70 31.34 0 70 0Z"
-                                fill="none"
-                            ></path>
-                        </svg>
                     </div>
 
                     <h1 class="sidebar-name">Zhyllan Fyllah</h1>
@@ -327,10 +301,6 @@
                     >
                         <span class="material-icons-round">computer</span>
                         aokazestudio.zhyllanfyllah.my.id
-                    </a>
-                    <a class="contact-item" href="https://cdn.zhyllanfyllah.my.id" target="_blank" rel="noopener">
-                        <span class="material-icons-round">cloud</span>
-                        cdn.zhyllanfyllah.my.id
                     </a>
                     <a class="contact-item" href="https://quran.zhyllanfyllah.my.id" target="_blank" rel="noopener">
                         <span class="material-icons-round">book</span>
@@ -636,7 +606,9 @@
                             </label>
                             <input type="hidden" name="_captcha" value="false">
                             <input type="hidden" name="_next" value="https://zhyllanfyllah.my.id/">
-                            <button class="contact-form__submit" type="submit">Kirim pesan</button>
+                            <button class="m3-btn m3-btn-filled contact-form__submit" type="submit">
+                                Kirim pesan
+                            </button>
                         </form>
                     </div>
                 </section>
