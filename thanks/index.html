@@ -1,0 +1,69 @@
+<!doctype html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="copyright" content="Zhyllan Fyllah">
+        <meta name="viewport" content="width=device-width, initial-scale=0.9">
+        <meta name="robots" content="noindex, nofollow">
+        <title>Terimakasih | Zhyllan Fyllah</title>
+        <style>
+            body {
+                background-color: rgb(180, 180, 175);
+                color: rgb(0, 0, 0);
+                font-size: 14px;
+                margin: 20px;
+                line-height: 1.6;
+            }
+
+            h1 {
+                font-style: inherit;
+            }
+
+            h3 {
+                font-size: 17px;
+                font-weight: bold;
+                margin-bottom: 8px;
+            }
+
+            p {
+                margin: 6px 0;
+            }
+
+            hr {
+                border: 0;
+                border-top: 1px solid #030303;
+                margin: 15px 0;
+            }
+
+            #count {
+                color: rgb(255, 0, 0);
+                font-size: 12px;
+                margin-top: 12px;
+                font-style: italic;
+                font-weight: 900;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>Terimakasih</h1>
+        <hr>
+        <h3>Terimakasih atas masukan, saran, pesan, maupun  pertanyaan yang kamu berikan, saya akan berusaha menjawabnya</h3>
+        <p>Setiap masukan, saran, pesan, maupun pertanyaan sangat berarti bagi saya untuk selalu ber-progress dan mencoba untuk lebih baik lagi kedepannya.</p>
+        <hr>
+        <p id="count">Redirect dalam 5 >>></p>
+        <script>
+            let t = 5;
+            const c = document.getElementById("count");
+            const tmr = setInterval(function() {
+                t--;
+
+                if (t > -1) {
+                    c.textContent = "Redirect dalam " + t + " >>>"
+                } else {
+                    clearInterval(tmr);
+                    window.history.back();
+                }
+            }, 1000);
+        </script>
+    </body>
+</html>
