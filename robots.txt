@@ -35,4 +35,4 @@ User-agent: *
 Allow: /
 Crawl-delay: 1
 
-Sitemap: https://zhyllanfyllah.my.id/sitemap.xml
+sitemap: https://zhyllanfyllah.my.id/sitemap.xml
