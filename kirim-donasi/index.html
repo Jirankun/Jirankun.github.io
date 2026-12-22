@@ -19,61 +19,68 @@
 
 <link rel="stylesheet" href="https://cdn.zhyllanfyllah.my.id/cdn/public/css/materialZ/1.0.0.css?v=1.3.0">
 <link rel="stylesheet" href="https://cdn.zhyllanfyllah.my.id/cdn/public/css/all-icons/1.0.0.css?v=1.0.0">
-<link rel="stylesheet" href="https://cdn.zhyllanfyllah.my.id/cdn/privite/css/kirim-donasi/1.0.0.css?v=1.2.0">
+<link rel="stylesheet" href="https://cdn.zhyllanfyllah.my.id/cdn/privite/css/kirim-donasi/1.0.0.css?v=1.5.0">
 </head>
 <body>
 
 <div class="support-card">
 
-  <div class="profile-wrap m3-profile" data-m3-profile>
-    <img
-      src="https://github.com/jirankun.png"
-      alt="Foto Zhyllan Fyllah"
-      width="120"
-      height="120"
-      decoding="async">
+  <div class="qris-panel">
+    <div class="qris-wrap">
+      <img src="https://cdn.zhyllanfyllah.my.id/cdn/privite/assets/all/qris.jpeg" alt="QRIS Code" class="qris-img"
+           draggable="false">
+      <div class="qris-shield" aria-hidden="true"></div>
+    </div>
   </div>
 
-  <h1 class="support-name">Zhyllan Fyllah</h1>
-  <p class="support-desc">
-    Hey yooo what's up! Makasih banyak udah mampir di proyek dan profile gw.
-    Pilih metode dukungan di bawah ini biar gw makin semangat ngoding dan dapet
-    beli kopi sebungkus 😁 Sukarela aja, gw terima apa adanya...
-  </p>
+  <div class="support-info">
 
-  <div class="menu-buttons">
-    <button class="btn-option btn-qris" id="qrisBtn" type="button" aria-expanded="false">
-      <span class="btn-label-wrap">
-        <span class="btn-label-item qris-label">
-          <span class="ic" style="--ic:url('https://cdn.zhyllanfyllah.my.id/cdn/public/all-icons/qr-code.svg')" aria-hidden="true"></span>
-          <span>Scan QRIS</span>
+    <div class="profile-wrap m3-profile" data-m3-profile>
+      <img
+        src="https://github.com/jirankun.png"
+        alt="Foto Zhyllan Fyllah"
+        width="120"
+        height="120"
+        decoding="async">
+    </div>
+
+    <h1 class="support-name">Zhyllan Fyllah</h1>
+    <p class="support-desc">
+      Hey yooo what's up! Makasih banyak udah mampir di proyek dan profile gw.
+      Pilih metode dukungan di bawah ini biar gw makin semangat ngoding dan dapet
+      beli kopi sebungkus 😁 Sukarela aja, gw terima apa adanya...
+    </p>
+
+    <div class="menu-buttons">
+      <button class="btn-option btn-qris" id="qrisBtn" type="button" aria-expanded="false">
+        <span class="btn-label-wrap">
+          <span class="btn-label-item qris-label">
+            <span class="ic" style="--ic:url('https://cdn.zhyllanfyllah.my.id/cdn/public/all-icons/qr-code.svg')" aria-hidden="true"></span>
+            <span>Scan QRIS</span>
+          </span>
+          <span class="btn-label-item close-label">
+            <span class="ic" style="--ic:url('https://cdn.zhyllanfyllah.my.id/cdn/public/all-icons/close.svg')" aria-hidden="true"></span>
+            <span>Tutup</span>
+          </span>
         </span>
-        <span class="btn-label-item close-label">
-          <span class="ic" style="--ic:url('https://cdn.zhyllanfyllah.my.id/cdn/public/all-icons/close.svg')" aria-hidden="true"></span>
-          <span>Tutup</span>
-        </span>
-      </span>
-    </button>
+      </button>
 
-    <div class="or">atau</div>
+      <div class="or">atau</div>
 
-    <a href="https://buymeacoffee.com/jirankun"
-       target="_blank" rel="noopener noreferrer"
-       class="btn-option btn-bmc">
-      <span class="ic" style="--ic:url('https://cdn.zhyllanfyllah.my.id/cdn/public/all-icons/cafe.svg')" aria-hidden="true"></span>
-      Buy Me a Coffee
-    </a>
+      <a href="https://buymeacoffee.com/jirankun"
+         target="_blank" rel="noopener noreferrer"
+         class="btn-option btn-bmc">
+        <span class="ic" style="--ic:url('https://cdn.zhyllanfyllah.my.id/cdn/public/all-icons/cafe.svg')" aria-hidden="true"></span>
+        Buy Me a Coffee
+      </a>
+    </div>
+
   </div>
 
 </div>
 
-<div id="qris-popup" class="popup-overlay" role="dialog" aria-modal="true" aria-labelledby="qrisTitle">
+<div id="qris-popup" class="popup-overlay" role="dialog" aria-modal="true" aria-label="QRIS">
   <div class="popup-content">
-    <h2 class="popup-title" id="qrisTitle">Scan QRIS</h2>
-    <p class="popup-desc">
-      Gunain GoPay, OVO, Dana, ShopeePay, atau aplikasi apa aja...
-    </p>
-
     <div class="qris-wrap">
       <img src="https://cdn.zhyllanfyllah.my.id/cdn/privite/assets/all/qris.jpeg" alt="QRIS Code" class="qris-img"
            draggable="false">
@@ -85,7 +92,7 @@
 </div>
 
 <script src="https://cdn.zhyllanfyllah.my.id/cdn/public/js/materialZ/1.0.0.js?v=1.1.0" defer></script>
-<script src="https://cdn.zhyllanfyllah.my.id/cdn/privite/js/kirim-donasi/1.0.0.js?v=1.0.0" defer></script>
+<script src="https://cdn.zhyllanfyllah.my.id/cdn/privite/js/kirim-donasi/1.0.0.js?v=1.1.0" defer></script>
 
 </body>
 </html>

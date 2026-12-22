@@ -46,10 +46,11 @@
             crossorigin
         />
         <link rel="preconnect" href="https://cdn.zhyllanfyllah.my.id" crossorigin />
+        <link rel="preconnect" href="https://api.listenbrainz.org" crossorigin />
         <link rel="preconnect" href="https://hackatime.zhyllanfyllah.my.id" crossorigin />
 
         <link href="https://cdn.zhyllanfyllah.my.id/cdn/public/css/materialZ/1.0.0.css?v=1.3.0" rel="stylesheet" />
-        <link href="https://cdn.zhyllanfyllah.my.id/cdn/privite/css/portofolio/1.0.0.css?v=1.3.4" rel="stylesheet" />
+        <link href="https://cdn.zhyllanfyllah.my.id/cdn/privite/css/portofolio/1.0.0.css?v=1.3.13" rel="stylesheet" />
         <script defer src="https://cdn.zhyllanfyllah.my.id/cdn/public/js/all-icons/1.0.0.js?v=1.0.0"></script>
 
         <link href="https://cdn.zhyllanfyllah.my.id/cdn/public/css/player/1.0.0.css?v=1.6.0" rel="stylesheet" />
@@ -137,6 +138,29 @@
                             />
                         </div>
                         <a
+                            class="now-playing"
+                            id="nowPlaying"
+                            data-listenbrainz-user="Jirankun"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            hidden
+                        >
+                            <svg class="now-playing__border" aria-hidden="true" focusable="false">
+                                <rect x="0" y="0" width="100%" height="100%" rx="18" ry="18" pathLength="100"></rect>
+                            </svg>
+                            <span class="now-playing__bubbles" aria-hidden="true">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </span>
+                            <span class="now-playing__status">
+                                <span class="ic" materialz-icon="musical-note" aria-hidden="true"></span>
+                                <span class="now-playing__status-text" id="nowPlayingStatus">Mendengarkan</span>
+                            </span>
+                            <span class="now-playing__source" id="nowPlayingSource" hidden></span>
+                            <span class="now-playing__track" id="nowPlayingTrack"></span>
+                        </a>
+                        <a
                             class="hackclub-flag hackclub-flag--top"
                             href="https://hackclub.com"
                             target="_blank"
@@ -155,7 +179,7 @@
                     </div>
 
                     <h1 class="sidebar-name">Zhyllan Fyllah</h1>
-                    <div class="sidebar-role">Student | Web &amp; Mobile Developer</div>
+                    <div class="sidebar-role">Pelajar | Pengembang Web &amp; Mobile</div>
                     <div class="sidebar-location-wrap">
                         <div class="sidebar-location">Indonesia</div>
                         <a
@@ -179,6 +203,15 @@
 
                 <div class="sidebar-bottom" id="links">
                     <h2 class="sidebar-label">Tautan dan Karya</h2>
+                    <a
+                        class="contact-item"
+                        href="https://www.zhyllanfyllah.my.id"
+                        target="_blank"
+                        rel="noopener"
+                        materialz-icon="build"
+                    >
+                        www.zhyllanfyllah.my.id
+                    </a>
                     <a
                         class="contact-item"
                         href="https://github.com/jirankun"
@@ -339,7 +372,7 @@
                                     class="hero-card__logo"
                                 />
                                 <span class="hero-card__name">SMK Bisa - Hebat</span>
-                                <span class="hero-card__desc">siap kerja, santun, mandiri, kreatif</span>
+                                <span class="hero-card__desc">Siap kerja, santun, mandiri, kreatif</span>
                             </div>
                             <div
                                 class="hero-card"
@@ -354,8 +387,8 @@
                                     alt="Osis Se-Indonesia"
                                     class="hero-card__logo"
                                 />
-                                <span class="hero-card__name">Osis Se-Indonesia</span>
-                                <span class="hero-card__desc">Anggota forum Osis Se-Indonesia</span>
+                                <span class="hero-card__name">OSIS Se-Indonesia</span>
+                                <span class="hero-card__desc">Anggota Forum OSIS Se-Indonesia</span>
                             </div>
                             <div
                                 class="hero-card"
@@ -370,10 +403,8 @@
                                     alt="Osis Smkn 1 Lembah Melintang"
                                     class="hero-card__logo"
                                 />
-                                <span class="hero-card__name">Osis Smkn 1 Lembah Melintang</span>
-                                <span class="hero-card__desc"
-                                    >Anggota Osis di sekolah, tepatnya divisi Jurnalistik</span
-                                >
+                                <span class="hero-card__name">OSIS SMKN 1 Lembah Melintang</span>
+                                <span class="hero-card__desc">Anggota OSIS sekolah, divisi Jurnalistik</span>
                             </div>
                             <div
                                 class="hero-card"
@@ -388,7 +419,7 @@
                                     alt="Osis Capeg.Sumatera Barat"
                                     class="hero-card__logo"
                                 />
-                                <span class="hero-card__name">Osis Capeg.Sumatera Barat</span>
+                                <span class="hero-card__name">OSIS Capeg Sumatera Barat</span>
                                 <span class="hero-card__desc">Koordinator Publikasi dan Dokumentasi</span>
                             </div>
                             <div
@@ -404,8 +435,8 @@
                                     alt="Smkn 1 Lembah Melintang"
                                     class="hero-card__logo"
                                 />
-                                <span class="hero-card__name">Smkn 1 lembah Melintang</span>
-                                <span class="hero-card__desc">Sekolah saya</span>
+                                <span class="hero-card__name">SMKN 1 Lembah Melintang</span>
+                                <span class="hero-card__desc">Sekolah tempat saya belajar</span>
                             </div>
                             <div
                                 class="hero-card"
@@ -421,7 +452,7 @@
                                     class="hero-card__logo"
                                 />
                                 <span class="hero-card__name">Teknik Komputer dan Jaringan (TKJ)</span>
-                                <span class="hero-card__desc">Jurusan yang Saya Ambil</span>
+                                <span class="hero-card__desc">Jurusan yang saya ambil</span>
                             </div>
                         </div>
                     </div>
@@ -444,36 +475,59 @@
                 <section class="section" id="about">
                     <h2 class="section-title">Tentang</h2>
                     <div class="about-text">
-                        <p>Halo🤗</p>
+                        <p>Halo! 🤗</p>
                         <p>
-                            Kenalin,saya
+                            Saya
                             <a
                                 href="https://www.google.com/search?client=firefox-b-d&channel=entpr&q=Zhyllan%20Fyllah"
                                 target="_blank"
                                 rel="noopener"
                                 >Zhyllan Fyllah</a
-                            >, seorang siswa
+                            >, siswa
                             <strong
                                 ><a href="https://smkn1lembahmelintang.sch.id" target="_blank" rel="noopener"
                                     >SMKN 1 Lembah Melintang</a
                                 ></strong
                             >
-                            jurusan Teknik Komputer dan Jaringan (TKJ) yang suka dan antusias belajar dan mengembangkan
-                            aplikasi web dan mobile.
+                            jurusan Teknik Komputer dan Jaringan (TKJ). Saya senang belajar dan mengembangkan aplikasi
+                            web dan mobile.
                         </p>
                         <p>
-                            Berfokus pada pengembangan aplikasi Android menggunakan
-                            <strong>Kotlin</strong>
-                            dan <strong>Jetpack Compose</strong>, serta pengembangan web dengan HTML, CSS, dan
-                            JavaScript. Sehari-hari menggunakan Linux CachyOS sebagai sistem operasi utama.
+                            Saya tertarik di bidang Rekayasa Perangkat Lunak (RPL). Saya memakai CachyOS, yaitu Linux
+                            berbasis Arch yang cocok untuk bermain game.
                         </p>
                         <p>
-                            Aktif di GitHub — mulai dari proyek open source, dan ikut berkontribusi dalam proyek
+                            Saya juga anggota Hack Club. Kamu bisa
                             <a
-                                href="https://github.com/chthollyphile/folia-major/blob/main/CONTRIBUTORS.md"
+                                href="https://hackatime.hackclub.com/@Jirankuns"
+                                target="_blank"
+                                rel="noopener"
+                                >melihat profil Hack Club saya</a
+                            >.
+                        </p>
+                        <p>
+                            Saya menulis blog di
+                            <a
+                                href="https://www.zhyllanfyllah.my.id"
+                                target="_blank"
+                                rel="noopener"
+                                >www.zhyllanfyllah.my.id</a
+                            >. Kamu juga bisa membacanya.
+                        </p>
+                        <p>
+                            Saya aktif di GitHub dan menjadi kontributor di proyek
+                            <a
+                                href="https://github.com/chthollyphile/folia-major/graphs/contributors"
                                 target="_blank"
                                 rel="noopener"
                                 >folia-major</a
+                            >
+                            dan
+                            <a
+                                href="https://github.com/furry-maimai-fork/folia-lite/graphs/contributors"
+                                target="_blank"
+                                rel="noopener"
+                                >folia-lite</a
                             >.
                         </p>
                     </div>
@@ -492,7 +546,7 @@
                             />
                         </a>
                         <div class="fallback">
-                            Statistik Hack a Time sedang mengalami gangguan.<br />
+                            Statistik Hackatime tidak dapat ditampilkan.<br />
                             Kunjungi
                             <a href="https://hackatime.hackclub.com/@Jirankun" target="_blank" rel="noopener"
                                 >hackatime.hackclub.com/@Jirankun</a
@@ -510,8 +564,7 @@
                                     srcset="https://commit-history.com/embed/Jirankun?theme=dark"
                                 />
                                 <img
-                                    alt="Jirankun's commit history"
-                                    alt="HackaTime"
+                                    alt="Riwayat commit GitHub Jirankun"
                                     loading="lazy"
                                     decoding="async"
                                     id="githubInsightsImg"
@@ -520,7 +573,7 @@
                             </picture>
                         </a>
                         <div class="fallback">
-                            Statistik Commit History sedang mengalami gangguan.<br />
+                            Statistik Commit History tidak dapat ditampilkan.<br />
                             Kunjungi
                             <a href="https://commit-history.com/Jirankun" target="_blank" rel="noopener"
                                 >https://commit-history.com/Jirankun</a
@@ -541,16 +594,14 @@
                             />
                         </a>
                         <div class="fallback">
-                            Statistik Tontonan anime saya sedang mengalami gangguan.<br />
+                            Statistik tontonan anime tidak dapat ditampilkan.<br />
                             Kunjungi
-                            <a href="https://anilist.co/user/7703948" target="_blank" rel="noopener"
-                                >https://anilist.co/user/7703948</a
-                            ><br />
-                            Untuk AniList, dan
+                            <a href="https://anilist.co/user/7703948" target="_blank" rel="noopener">AniList</a
+                            >
+                            atau
                             <a href="https://myanimelist.net/profile/JiRuNeKo" target="_blank" rel="noopener"
-                                >https://myanimelist.net/profile/JiRuNeKo</a
-                            ><br />
-                            Untuk MyAnimeList
+                                >MyAnimeList</a
+                            >.
                         </div>
                     </div>
                 </section>
@@ -672,8 +723,8 @@
                     <div class="contact-section__inner">
                         <h2 class="section-title" id="contactFormTitle">Kirim Pesan</h2>
                         <p class="contact-section__intro">
-                            Jika ada pertanyaan, silahkan isi formulir dibawah ini, saya akan berusaha membalasnya ke
-                            email yang kamu isi:
+                            Jika ada pertanyaan atau saran, silakan isi formulir di bawah ini. Saya akan berusaha
+                            membalas ke email yang kamu isi.
                         </p>
                         <form
                             class="contact-form"
@@ -687,7 +738,7 @@
                                     type="email"
                                     name="email"
                                     autocomplete="email"
-                                    placeholder="ucok.bercabang.bukir@uck.com"
+                                    placeholder="nama@email.com"
                                     required
                                 />
                             </label>
@@ -696,7 +747,7 @@
                                 <textarea
                                     class="contact-form__message"
                                     name="message"
-                                    placeholder="Pesan/Saran..."
+                                    placeholder="Tulis pesan atau saran kamu..."
                                     rows="5"
                                     required
                                 ></textarea>
@@ -708,8 +759,8 @@
                     </div>
                 </section>
                 <div class="footer">
-                    © 2025 Zhyllan Fyllah — Jirankun | dihosting menggunakan
-                    <a href="https://cloudflare.com">Cloudflare</a>
+                    © 2025 Zhyllan Fyllah — Jirankun. Dihosting dengan
+                    <a href="https://cloudflare.com" target="_blank" rel="noopener">Cloudflare</a>.
                 </div>
                 <a href="https://notbyai.fyi" target="_blank" rel="noopener" aria-label="Badge Not By AI">
                     <div class="notai-block">
@@ -771,21 +822,27 @@
         </div>
 
         <nav class="fab" aria-label="Tautan cepat">
-            <a class="fab-item" href="/dokumen" materialz-icon="document-text">
+            <a
+                class="fab-item"
+                href="https://zhyllanfyllah.my.id/dokumen"
+                target="_blank"
+                rel="noopener"
+                materialz-icon="document-text"
+            >
                 <span class="fab-tip">Dokumen</span>
             </a>
             <a
                 class="fab-item"
-                href="https://github.com/Jirankun?tab=repositories"
+                href="https://zhyllanfyllah.my.id/karya"
                 target="_blank"
                 rel="noopener"
-                materialz-icon="clipboard"
+                materialz-icon="git-branch"
             >
-                <span class="fab-tip">Repositori</span>
+                <span class="fab-tip">Karya</span>
             </a>
             <a
                 class="fab-item"
-                href="https://zhyllanfyllah.my.id/open"
+                href="https://zhyllanfyllah.my.id/kontak"
                 target="_blank"
                 rel="noopener"
                 materialz-icon="chatbubble-ellipses"
@@ -802,6 +859,7 @@
             src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6754329161781195"
             crossorigin="anonymous"
         ></script>
+        <script src="https://cdn.zhyllanfyllah.my.id/cdn/privite/js/now-playing/1.0.0.js?v=1.2.0" defer></script>
         <script src="https://cdn.zhyllanfyllah.my.id/cdn/privite/js/portofolio/1.0.0.js?v=1.2.0" defer></script>
     </body>
 </html>
