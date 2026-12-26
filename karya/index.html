@@ -36,18 +36,18 @@
             <a class="karya-back" href="/" materialz-icon="arrow-back">Kembali ke portofolio</a>
 
             <header class="karya-header">
-                <p class="karya-eyebrow">Karya</p>
-                <h1 class="karya-title">Repositori Jirankun</h1>
+                <p class="karya-eyebrow">Kontribusi</p>
+                <h1 class="karya-title">Saya</h1>
                 <p class="karya-subtitle">
-                    Kumpulan proyek yang saya kerjakan di GitHub.
+                    Berikut proyek yang saya kerjakan dan berkuntribusi di GitHub
                 </p>
             </header>
 
             <section class="karya-section">
-                <h2 class="section-title">Proyek</h2>
+                <h2 class="section-title">Repositori</h2>
                 <p class="karya-status" id="status" role="status" aria-live="polite">
                     <span materialz-icon="sync" aria-hidden="true"></span>
-                    <span id="statusText">Memuat proyek…</span>
+                    <span id="statusText">Memuat...</span>
                 </p>
                 <div class="karya-grid" id="grid"></div>
             </section>
@@ -131,7 +131,7 @@
                 })
                 .then(data => {
                     if (!Array.isArray(data) || data.length === 0) {
-                        throw new Error('Daftar proyek kosong.');
+                        throw new Error('Tidak ada proyek yang di pin');
                     }
                     renderRepos(data);
                 })
@@ -142,5 +142,8 @@
                         '<span>Gagal memuat proyek. Coba muat ulang halaman beberapa saat lagi.</span>';
                 });
         </script>
+        <noscript>
+            <p>Harap aktifkan javascript, karena konten ini membutuhkan javascript agar bisa dimuat.</p>
+        </noscript>
     </body>
 </html>
